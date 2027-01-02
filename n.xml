@@ -380,4 +380,14 @@
 		<previous />
 		<url><![CDATA[https://www.forexfactory.com/calendar/370-us-bank-holiday]]></url>
 	</event>
+	<event>
+		<title>President Trump Speaks</title>
+		<country>USD</country>
+		<date><![CDATA[01-02-2027]]></date>
+		<time><![CDATA[2:00pm]]></time>
+		<impact><![CDATA[Medium]]></impact>
+		<forecast />
+		<previous />
+		<url><![CDATA[https://www.forexfactory.com/calendar/645-us-president-trump-speaks]]></url>
+	</event>
 </weeklyevents>
